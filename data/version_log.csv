@@ -1,0 +1,3 @@
+version,records,conditions,change
+V1,250,Regular academic operations,Initial synthetic regular-day dataset
+V2,350,250 regular + 100 examination,Added 100 exam-period records with meal-specific attendance shifts
